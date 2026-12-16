@@ -95,6 +95,7 @@ beeing outdated and deprecated.
   - [statewatch](http://www.statewatch.org/)
   - [transparency](https://www.transparency.org/)
   - [freedom of press](https://rsf.org/en/ranking)
+  - [civichalls bill tracker](https://civichalls.com/bills/)
 
 </details>
 
